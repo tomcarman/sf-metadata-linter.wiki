@@ -20,7 +20,7 @@
 **Description**
 * Custom objects should have a description, describing how the object is used.
 
-**MetadataTypes**
+**Metadata Types**
 * Custom Object
 
 **Implementation**
@@ -37,7 +37,7 @@ Source: [src/rules/object-should-have-a-description.ts](https://github.com/tomca
 **Description**
 * A custom object should have a description, describing how the object is used. The description should be at least `{option.minimumLength}` characters long.
 
-**MetadataTypes**
+**Metadata Types**
 * Custom Object
 
 **Implementation**
@@ -60,7 +60,7 @@ Source: [src/rules/object-description-minimum-length.ts](https://github.com/tomc
 **Description**
 * Custom fields should have a description, describing how the field is used.
 
-**MetadataTypes**
+**Metadata Types**
 * Custom Field
 
 **Implementation**
@@ -83,7 +83,7 @@ Source: [src/rules/field-description-minimum-length.ts](https://github.com/tomca
 **Description**
 * A custom field should have a description, describing how the field is used. The description should be at least `{option.minimumLength}` characters long.
 
-**MetadataTypes**
+**Metadata Types**
 * Custom Field
 
 **Implementation**
@@ -106,7 +106,7 @@ Source: [src/rules/field-description-minimum-length.ts](https://github.com/tomca
 **Description**
 * Flows should have a description, describing how the Flow is used.
 
-**MetadataTypes**
+**Metadata Types**
 * Flow
 
 **Implementation**
@@ -123,7 +123,7 @@ Source: [src/rules/flow-should-have-a-description.ts](https://github.com/tomcarm
 **Description**
 * A Flow should have a description, describing how the flow is used. The description should be at least `{option.minimumLength}` characters long.
 
-**MetadataTypes**
+**Metadata Types**
 * Flow
 
 **Implementation**
@@ -146,7 +146,7 @@ Source: [src/rules/flow-description-minimum-length.ts](https://github.com/tomcar
 **Description**
 * A Validation Rule should have a description, describing how the Validation Rule is used. The description should be at least `{option.minimumLength}` characters long.
 
-**MetadataTypes**
+**Metadata Types**
 * Validation Rule
 
 **Implementation**
@@ -169,7 +169,7 @@ Source: [src/rules/validation-rule-description-minimum-length.ts](https://github
 **Description**
 * A Validation Rule should have a description, describing how the Validation Rule is used. The description should be at least `{option.minimumLength}` characters long.
 
-**MetadataTypes**
+**Metadata Types**
 * Validation Rule
 
 **Implementation**
@@ -194,7 +194,7 @@ Source: [src/rules/validation-rule-error-minimum-length.ts](https://github.com/t
 <br><br>or<br><br>
 Metadata of types: `{option.types}` should have one of the following prefixes: `{option.prefixes}`
 
-**MetadataTypes**
+**Metadata Types**
 * All custom metadata, or the types defined in `option.types`
 
 **Implementation**
