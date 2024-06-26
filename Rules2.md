@@ -1,6 +1,4 @@
 
-# Rules
-
 * [object-should-have-a-description](#object-should-have-a-description)
 * [object-description-minimum-length](#object-description-minimum-length)
 * [field-should-have-a-description](#field-should-have-a-description)
@@ -13,7 +11,7 @@
 
 <br>
 
-# Documentation
+# Rule Documentation
 
 ## object-should-have-a-description
 
