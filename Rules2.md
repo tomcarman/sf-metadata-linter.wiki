@@ -1,5 +1,5 @@
 
-# Rule Set
+# Rules
 
 * [object-should-have-a-description](object-should-have-a-description)
 * [object-description-minimum-length](object-description-minimum-length)
@@ -11,7 +11,9 @@
 * [validation-rule-error-minimum-length](validation-rule-error-minimum-length)
 * [metadata-should-have-prefix](metadata-should-have-prefix)
 
-# Rule Documentation
+<br>
+
+# Documentation
 
 ## object-should-have-a-description
 
