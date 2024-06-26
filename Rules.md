@@ -9,7 +9,7 @@
 * [validation-rule-error-minimum-length](#validation-rule-error-minimum-length)
 * [metadata-should-have-prefix](#metadata-should-have-prefix)
 * [metadata-should-not-have-prefix](#metadata-should-not-have-prefix)
-* [picklist-values-should-not-contain-double-spaces](picklist-values-should-not-contain-double-spaces)
+* [picklist-values-should-not-contain-double-spaces](#picklist-values-should-not-contain-double-spaces)
 
 <br>
 
