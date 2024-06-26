@@ -17,13 +17,13 @@
 
 ## object-should-have-a-description
 
-#### Description
+**Description**
 Custom objects should have a description, describing how the object is used.
 
-#### Metadata Types
+**MetadataTypes**
 * Custom Object
 
-#### Implementation
+**Implementation**
 
 * Identifies metadata files that end with `.object-meta.xml` and have a `__c` or `__e` in the filename. 
 * Checks for a `<description>` tag in the file. 
