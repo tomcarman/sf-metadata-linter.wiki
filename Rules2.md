@@ -2,6 +2,8 @@
 * [object-description-minimum-length](#object-description-minimum-length)
 * [field-should-have-a-description](#field-should-have-a-description)
 
+<br>
+
 ## object-should-have-a-description
 
 #### Description
@@ -18,7 +20,7 @@ Checks for a `<description>` tag in the file.
 
 Source: [src/rules/object-should-have-a-description.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/object-should-have-a-description.ts)
 
-
+<br>
 
 ## object-description-minimum-length
 
@@ -41,7 +43,7 @@ Source: [src/rules/object-description-minimum-length.ts](https://github.com/tomc
 | --- | --- | ---| --- |
 |`minimumLength`| The minimum length that the custom object description should meet. | integer | `30` |
 
-
+<br>
 
 ## field-should-have-a-description
 
