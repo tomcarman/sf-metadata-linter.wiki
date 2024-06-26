@@ -38,7 +38,7 @@ Source: [src/rules/object-description-minimum-length.ts](https://github.com/tomc
 
 #### Options
 
-| name | description | type | example 
+| Name | Description | Type | Example |
 | --- | --- | ---| --- |
 |`minimumLength`| (optional, defaults to 50) The minimum length that the custom object description should meet. | integer | `30` |
 
@@ -61,7 +61,7 @@ Source: [src/rules/field-description-minimum-length.ts](https://github.com/tomca
 
 #### Options
 
-| name | description | type | example 
+| Name | Description | Type | Example |
 | --- | --- | ---| --- |
 |`minimumLength`| (optional, defaults to 50) The minimum length that the custom field description should meet. | integer | `30` |
 
@@ -84,7 +84,7 @@ Source: [src/rules/field-description-minimum-length.ts](https://github.com/tomca
 
 #### Options
 
-| name | description | type | example 
+| Name | Description | Type | Example |
 | --- | --- | ---| --- |
 |`minimumLength`| (optional, defaults to 50) The minimum length that the custom field description should meet. | integer | `30` |
 
@@ -124,7 +124,7 @@ Source: [src/rules/flow-description-minimum-length.ts](https://github.com/tomcar
 
 #### Options
 
-| name | description | type | example 
+| Name | Description | Type | Example |
 | --- | --- | ---| --- |
 |`minimumLength`| (optional, defaults to 50) The minimum length that the Flow description should meet. | integer | `30` |
 
@@ -147,7 +147,7 @@ Source: [src/rules/validation-rule-description-minimum-length.ts](https://github
 
 #### Options
 
-| name | description | type | example 
+| Name | Description | Type | Example |
 | --- | --- | ---| --- |
 |`minimumLength`| (optional, defaults to 50) The minimum length that the Validation Rule description should meet. | integer | `30` |
 
@@ -170,7 +170,7 @@ Source: [src/rules/validation-rule-error-minimum-length.ts](https://github.com/t
 
 #### Options
 
-| name | description | type | example 
+| Name | Description | Type | Example |
 | --- | --- | ---| --- |
 |`minimumLength`| (optional, defaults to 50) The minimum length that the Validation Rule error message should meet. | integer | `30` |
 
@@ -197,10 +197,10 @@ Source: [src/rules/metadata-should-have-prefix.ts](https://github.com/tomcarman/
 
 #### Options
 
-| name | description | type | example 
+| Name | Description | Type | Example |
 | --- | --- | ---| --- |
-| `prefixes` | (required) The prefixes you want the rule to check against | string (comma delimited) | `ACME_, EC_` |
-| `types` | (optional) The types of metadata you want this rule to run against. If not specified, the rule will run against all custom metadata. | string (comma delimited) of metadata types, based on the file extension (case sensitive) - eg. For `.flow-meta.xml` use `flow`, for `.validationRule-meta.xml` use `validationRule` etc. | `ACME_, EC_` |
+| `prefixes` | (required) The prefixes you want the rule to check against | string (comma delimited) of prefixes | `ACME_, EC_` |
+| `types` | (optional) The types of metadata you want this rule to run against. If not specified, the rule will run against all custom metadata. | string (comma delimited) of metadata types, based on the file extension (case sensitive) - eg. For `.flow-meta.xml` use `flow`, for `.validationRule-meta.xml` use `validationRule` etc. | `field, fieldSet, listView` |
  `exclude-namespaces` | (optional) The namespace of any custom metadata you wish to exclude from the rule | string (comma delimited) of namespaces | `FinServ__, et4ae5__` |
 
 <br>
