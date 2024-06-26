@@ -6,6 +6,10 @@
 * [field-description-minimum-length](#field-description-minimum-length)
 * [flow-should-have-a-description](#flow-should-have-a-description)
 * [flow-description-minimum-length](#flow-description-minimum-length)
+* [validation-rule-should-have-a-description](#validation-rule-should-have-a-description)
+* [validation-rule-description-minimum-length](#validation-rule-description-minimum-length)
+* [validation-rule-error-minimum-length](#validation-rule-error-minimum-length)
+
 
 # Rule Details
 
