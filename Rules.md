@@ -17,11 +17,8 @@
 
 ## object-should-have-a-description
 
-**Short Description** <br>
-Custom objects should have description.
-
-**Full Description** <br>
-Custom objects should have a description, describing how the object is used.
+**Description**
+* Custom objects should have a description, describing how the object is used.
 
 **MetadataTypes**
 * Custom Object
