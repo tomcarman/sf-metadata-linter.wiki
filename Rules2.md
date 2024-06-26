@@ -47,7 +47,7 @@ A custom object should have a description, describing how the object is used. Th
 
 Source: [src/rules/object-description-minimum-length.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/object-description-minimum-length.ts)
 
-#### Options
+**Options**
 
 | Name | Description | Type | Example |
 | --- | --- | ---| --- |
@@ -70,7 +70,7 @@ Custom fields should have a description, describing how the field is used.
 
 Source: [src/rules/field-description-minimum-length.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/field-description-minimum-length.ts)
 
-#### Options
+**Options**
 
 | Name | Description | Type | Example |
 | --- | --- | ---| --- |
@@ -93,7 +93,7 @@ A custom field should have a description, describing how the field is used. The 
 
 Source: [src/rules/field-description-minimum-length.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/field-description-minimum-length.ts)
 
-#### Options
+**Options**
 
 | Name | Description | Type | Example |
 | --- | --- | ---| --- |
@@ -133,7 +133,7 @@ A Flow should have a description, describing how the flow is used. The descripti
 
 Source: [src/rules/flow-description-minimum-length.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/flow-description-minimum-length.ts)
 
-#### Options
+**Options**
 
 | Name | Description | Type | Example |
 | --- | --- | ---| --- |
@@ -156,7 +156,7 @@ A Validation Rule should have a description, describing how the Validation Rule 
 
 Source: [src/rules/validation-rule-description-minimum-length.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/validation-rule-description-minimum-length.ts)
 
-#### Options
+**Options**
 
 | Name | Description | Type | Example |
 | --- | --- | ---| --- |
@@ -179,7 +179,7 @@ A Validation Rule should have a description, describing how the Validation Rule 
 
 Source: [src/rules/validation-rule-error-minimum-length.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/validation-rule-error-minimum-length.ts)
 
-#### Options
+**Options**
 
 | Name | Description | Type | Example |
 | --- | --- | ---| --- |
@@ -206,7 +206,7 @@ Metadata of types: `{option.types}` should have one of the following prefixes: `
 
 Source: [src/rules/metadata-should-have-prefix.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/metadata-should-have-prefix.ts)
 
-#### Options
+**Options**
 
 | Name | Description | Type | Example |
 | --- | --- | ---| --- |
