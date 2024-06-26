@@ -34,13 +34,13 @@ Source: [src/rules/object-should-have-a-description.ts](https://github.com/tomca
 
 ## object-description-minimum-length
 
-#### Description
+**Description** <br><br>
 A custom object should have a description, describing how the object is used. The description should be at least `{option.minimumLength}` characters long.
 
-#### Metadata Types
+**MetadataTypes**
 * Custom Object
 
-#### Implementation
+**Implementation**
 
 * Identifies metadata files that end with `.object-meta.xml` and have a `__c` or `__e` in the filename.
 * Checks the length of the value in the `<description>` tag in the file against the `{option.minimumLength}`
@@ -57,13 +57,13 @@ Source: [src/rules/object-description-minimum-length.ts](https://github.com/tomc
 
 ## field-should-have-a-description
 
-#### Description
+**Description** <br><br>
 Custom fields should have a description, describing how the field is used.
 
-#### Metadata Types
+**MetadataTypes**
 * Custom Field
 
-#### Implementation
+**Implementation**
 
 * Identifies metadata files that end with `.field-meta.xml` and have a `__c` or `__e` in the filename.
 * Checks the length of the value in the `<description>` tag in the file against the `{option.minimumLength}`
@@ -80,13 +80,13 @@ Source: [src/rules/field-description-minimum-length.ts](https://github.com/tomca
 
 ## field-description-minimum-length
 
-#### Description
+**Description** <br><br>
 A custom field should have a description, describing how the field is used. The description should be at least `{option.minimumLength}` characters long.
 
-#### Metadata Types
+**MetadataTypes**
 * Custom Field
 
-#### Implementation
+**Implementation**
 
 * Identifies metadata files that end with `.field-meta.xml` and have a `__c` or `__e` in the filename.
 * Checks the length of the value in the `<description>` tag in the file against the `{option.minimumLength}`
@@ -103,13 +103,13 @@ Source: [src/rules/field-description-minimum-length.ts](https://github.com/tomca
 
 ## flow-should-have-a-description
 
-#### Description
+**Description** <br><br>
 Flows should have a description, describing how the Flow is used.
 
-#### Metadata Types
+**MetadataTypes**
 * Flow
 
-#### Implementation
+**Implementation**
 
 * Identifies metadata files that end with `.flow-meta.xml`. 
 * Checks for a `<description>` tag in the file. 
@@ -120,13 +120,13 @@ Source: [src/rules/flow-should-have-a-description.ts](https://github.com/tomcarm
 
 ## flow-description-minimum-length
 
-#### Description
+**Description** <br><br>
 A Flow should have a description, describing how the flow is used. The description should be at least `{option.minimumLength}` characters long.
 
-#### Metadata Types
+**MetadataTypes**
 * Flow
 
-#### Implementation
+**Implementation**
 
 * Identifies metadata files that end with `.flow-meta.xml`
 * Checks the length of the value in the `<description>` tag in the file against the `{option.minimumLength}`
@@ -143,13 +143,13 @@ Source: [src/rules/flow-description-minimum-length.ts](https://github.com/tomcar
 
 ## validation-rule-description-minimum-length
 
-#### Description
+**Description** <br><br>
 A Validation Rule should have a description, describing how the Validation Rule is used. The description should be at least `{option.minimumLength}` characters long.
 
-#### Metadata Types
+**MetadataTypes**
 * Validation Rule
 
-#### Implementation
+**Implementation**
 
 * Identifies metadata files that end with `.validationRule-meta.xml`
 * Checks the length of the value in the `<description>` tag in the file against the `{option.minimumLength}`
@@ -166,13 +166,13 @@ Source: [src/rules/validation-rule-description-minimum-length.ts](https://github
 
 ## validation-rule-error-minimum-length
 
-#### Description
+**Description** <br><br>
 A Validation Rule should have a description, describing how the Validation Rule is used. The description should be at least `{option.minimumLength}` characters long.
 
-#### Metadata Types
+**MetadataTypes**
 * Validation Rule
 
-#### Implementation
+**Implementation**
 
 * Identifies metadata files that end with `.validationRule-meta.xml`
 * Checks the length of the value in the `<errorMessage>` tag in the file against the `{option.minimumLength}`
@@ -189,15 +189,15 @@ Source: [src/rules/validation-rule-error-minimum-length.ts](https://github.com/t
 
 ## metadata-should-have-prefix
 
-#### Description
+**Description** <br><br>
 All metata must have an API name prefix of one of the following: `{option.prefixes}`
 <br><br>or<br><br>
 Metadata of types: `{option.types}` should have one of the following prefixes: `{option.prefixes}`
 
-#### Metadata Types
+**MetadataTypes**
 * All custom metadata, or the types defined in `option.types`
 
-#### Implementation
+**Implementation**
 
 * This rule can be used to enforce certain naming conventions, eg. prefixing metadata names with `ACME_`.<
 * It identifies all custom metadata files, or metadata of the type definied in `options.types`.<
