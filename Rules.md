@@ -10,6 +10,7 @@
 * [metadata-should-have-prefix](#metadata-should-have-prefix)
 * [metadata-should-not-have-prefix](#metadata-should-not-have-prefix)
 * [picklist-values-should-not-contain-double-spaces](#picklist-values-should-not-contain-double-spaces)
+* [value-set-should-not-contain-double-spaces](#value-set-should-not-contain-double-spaces)
 
 <br>
 
@@ -254,7 +255,7 @@ Source: [src/rules/metadata-should-not-have-prefix.ts](https://github.com/tomcar
 ## picklist-values-should-not-contain-double-spaces
 
 **Description**
-* Picklist labales and values should not contain double spaces eg. `Offer  Made`.
+* Picklist labels and values should not contain double spaces eg. `Offer  Made`.
 
 **Metadata Types**
 * Custom Field of type Picklist or MultiselectPicklist
@@ -266,3 +267,23 @@ Source: [src/rules/metadata-should-not-have-prefix.ts](https://github.com/tomcar
 * Checks all entries in the picklist (both label and value) for double spaces eg. `  `
 
 Source: [src/rules/picklist-values-should-not-contain-double-spaces.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/picklist-values-should-not-contain-double-spaces.ts)
+
+<br>
+
+## value-set-should-not-contain-double-spaces
+
+**Description**
+* Value Set labels and values should not contain double spaces eg. `Offer  Made`.
+
+**Metadata Types**
+* StandardValueSet
+* GlobalValueSet
+
+**Implementation**
+
+* Identifies metadata files that end with `.standardValueSet-meta.xml` or `globalValueSet-meta.xml` 
+* Checks all entries in the picklist (both label and value) for double spaces eg. `  `
+
+Source: [src/rules/value-set-should-not-contain-double-spaces.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/value-set-should-not-contain-double-spaces.ts)
+
+<br>
