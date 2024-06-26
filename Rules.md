@@ -1,11 +1,11 @@
 # Rules
 
-[object-should-have-a-description](#object-should-have-a-description)
-[object-description-minimum-length](#object-description-minimum-length)
-[field-should-have-a-description](#field-should-have-a-description)
-[field-description-minimum-length](#field-description-minimum-length)
-[flow-should-have-a-description](#flow-should-have-a-description)
-[flow-description-minimum-length](#flow-description-minimum-length)
+* [object-should-have-a-description](#object-should-have-a-description)
+* [object-description-minimum-length](#object-description-minimum-length)
+* [field-should-have-a-description](#field-should-have-a-description)
+* [field-description-minimum-length](#field-description-minimum-length)
+* [flow-should-have-a-description](#flow-should-have-a-description)
+* [flow-description-minimum-length](#flow-description-minimum-length)
 
 # Rule Details
 
