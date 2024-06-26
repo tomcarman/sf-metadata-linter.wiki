@@ -13,6 +13,8 @@
 
 # Rule Documentation
 
+<br><br>
+
 ## object-should-have-a-description
 
 **Description** <br><br>
