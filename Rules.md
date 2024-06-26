@@ -11,9 +11,9 @@
 
 <br>
 
-# Rule Documentation
+# Documentation
 
-<br><br>
+<br>
 
 ## object-should-have-a-description
 
