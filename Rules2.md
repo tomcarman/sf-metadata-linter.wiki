@@ -4,13 +4,13 @@
 
 ## object-should-have-a-description
 
-### Description
+#### Description
 Custom objects should have a description, describing how the object is used.
 
-### Metadata Types
+#### Metadata Types
 * Custom Object
 
-### Implementation
+#### Implementation
 
 Identifies metadata files that end with `.object-meta.xml` and have a `__c` or `__e` in the filename. 
 
@@ -22,20 +22,20 @@ Source: [src/rules/object-should-have-a-description.ts](https://github.com/tomca
 
 ## object-description-minimum-length
 
-### Description
+#### Description
 A custom object should have a description, describing how the object is used. The description should be at least `{option.minimumLength}` characters long.
 
-### Metadata Types
+#### Metadata Types
 * Custom Object
 
-### Implementation
+#### Implementation
 
 * Identifies metadata files that end with `.object-meta.xml` and have a `__c` or `__e` in the filename.
 * Checks the length of the value in the `<description>` tag in the file against the `{option.minimumLength}`
 
 Source: [src/rules/object-description-minimum-length.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/object-description-minimum-length.ts)
 
-### Options
+#### Options
 
 | name | description | type | example 
 | --- | --- | ---| --- |
@@ -45,20 +45,20 @@ Source: [src/rules/object-description-minimum-length.ts](https://github.com/tomc
 
 ## field-should-have-a-description
 
-### Description
+#### Description
 Custom fields should have a description, describing how the field is used.
 
-### Metadata Types
+#### Metadata Types
 * Custom Field
 
-### Implementation
+#### Implementation
 
 * Identifies metadata files that end with `.field-meta.xml` and have a `__c` or `__e` in the filename.
 * Checks the length of the value in the `<description>` tag in the file against the `{option.minimumLength}`
 
 Source: [src/rules/field-description-minimum-length.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/field-description-minimum-length.ts)
 
-### Options
+#### Options
 
 | name | description | type | example 
 | --- | --- | ---| --- |
