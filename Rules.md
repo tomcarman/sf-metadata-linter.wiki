@@ -8,6 +8,8 @@
 * [validation-rule-description-minimum-length](#validation-rule-description-minimum-length)
 * [validation-rule-error-minimum-length](#validation-rule-error-minimum-length)
 * [metadata-should-have-prefix](#metadata-should-have-prefix)
+* [metadata-should-not-have-prefix](#metadata-should-not-have-prefix)
+* [picklist-values-should-not-contain-double-spaces](picklist-values-should-not-contain-double-spaces)
 
 <br>
 
@@ -264,5 +266,3 @@ Source: [src/rules/metadata-should-not-have-prefix.ts](https://github.com/tomcar
 * Checks all entries in the picklist (both label and value) for double spaces eg. `  `
 
 Source: [src/rules/picklist-values-should-not-contain-double-spaces.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/picklist-values-should-not-contain-double-spaces.ts)
-
-<br>
