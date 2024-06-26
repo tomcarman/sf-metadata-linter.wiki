@@ -248,3 +248,21 @@ Source: [src/rules/metadata-should-not-have-prefix.ts](https://github.com/tomcar
  `exclude-namespaces` | (optional) The namespace of any custom metadata you wish to exclude from the rule | string (comma delimited) of namespaces | `FinServ__, et4ae5__` |
 
 <br>
+
+## picklist-values-should-not-contain-double-spaces
+
+**Description**
+* Picklist labales and values should not contain double spaces eg. `Offer  Made`.
+
+**Metadata Types**
+* Custom Field of type Picklist or MultiselectPicklist
+
+**Implementation**
+
+* Identifies metadata files that end with `.field-meta.xml`
+* Checks if they have a type of `Picklist` or `MultiselectPicklist`
+* Checks all entries in the picklist (both label and value) for double spaces eg. `  `
+
+Source: [src/rules/picklist-values-should-not-contain-double-spaces.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/picklist-values-should-not-contain-double-spaces.ts)
+
+<br>
