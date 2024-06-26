@@ -17,7 +17,7 @@ Custom objects should have a description, describing how the object is used.
 * Identifies metadata files that end with `.object-meta.xml` and have a `__c` or `__e` in the filename. 
 * Checks for a `<description>` tag in the file. 
 
-source: [src/rules/object-should-have-a-description.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/object-should-have-a-description.ts)
+Source: [src/rules/object-should-have-a-description.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/object-should-have-a-description.ts)
 
 <br>
 
@@ -34,7 +34,7 @@ A custom object should have a description, describing how the object is used. Th
 * Identifies metadata files that end with `.object-meta.xml` and have a `__c` or `__e` in the filename.
 * Checks the length of the value in the `<description>` tag in the file against the `{option.minimumLength}`
 
-source: [src/rules/object-description-minimum-length.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/object-description-minimum-length.ts)
+Source: [src/rules/object-description-minimum-length.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/object-description-minimum-length.ts)
 
 #### Options
 
@@ -57,7 +57,7 @@ Custom fields should have a description, describing how the field is used.
 * Identifies metadata files that end with `.field-meta.xml` and have a `__c` or `__e` in the filename.
 * Checks the length of the value in the `<description>` tag in the file against the `{option.minimumLength}`
 
-source: [src/rules/field-description-minimum-length.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/field-description-minimum-length.ts)
+Source: [src/rules/field-description-minimum-length.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/field-description-minimum-length.ts)
 
 #### Options
 
@@ -80,7 +80,7 @@ A custom field should have a description, describing how the field is used. The 
 * Identifies metadata files that end with `.field-meta.xml` and have a `__c` or `__e` in the filename.
 * Checks the length of the value in the `<description>` tag in the file against the `{option.minimumLength}`
 
-source: [src/rules/field-description-minimum-length.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/field-description-minimum-length.ts)
+Source: [src/rules/field-description-minimum-length.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/field-description-minimum-length.ts)
 
 #### Options
 
@@ -103,7 +103,7 @@ Flows should have a description, describing how the Flow is used.
 * Identifies metadata files that end with `.flow-meta.xml`. 
 * Checks for a `<description>` tag in the file. 
 
-source: [src/rules/flow-should-have-a-description.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/flow-should-have-a-description.ts)
+Source: [src/rules/flow-should-have-a-description.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/flow-should-have-a-description.ts)
 
 <br>
 
@@ -120,7 +120,7 @@ A Flow should have a description, describing how the flow is used. The descripti
 * Identifies metadata files that end with `.flow-meta.xml`
 * Checks the length of the value in the `<description>` tag in the file against the `{option.minimumLength}`
 
-source: [src/rules/flow-description-minimum-length.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/flow-description-minimum-length.ts)
+Source: [src/rules/flow-description-minimum-length.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/flow-description-minimum-length.ts)
 
 #### Options
 
@@ -143,7 +143,7 @@ A Validation Rule should have a description, describing how the Validation Rule 
 * Identifies metadata files that end with `.validationRule-meta.xml`
 * Checks the length of the value in the `<description>` tag in the file against the `{option.minimumLength}`
 
-source: [src/rules/validation-rule-description-minimum-length.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/validation-rule-description-minimum-length.ts)
+Source: [src/rules/validation-rule-description-minimum-length.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/validation-rule-description-minimum-length.ts)
 
 #### Options
 
@@ -166,7 +166,7 @@ A Validation Rule should have a description, describing how the Validation Rule 
 * Identifies metadata files that end with `.validationRule-meta.xml`
 * Checks the length of the value in the `<errorMessage>` tag in the file against the `{option.minimumLength}`
 
-source: [src/rules/validation-rule-error-minimum-length.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/validation-rule-error-minimum-length.ts)
+Source: [src/rules/validation-rule-error-minimum-length.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/validation-rule-error-minimum-length.ts)
 
 #### Options
 
@@ -193,7 +193,7 @@ Metadata of types: `{option.types}` should have one of the following prefixes: `
 * Some objects are implicitly custom (eg. Validation Rule), but for metadata like Custom Fields, it checks for the presence of a `__c` or `__e` etc to avoid running against standard fields.
 * For the identified metadata files, it checks that the filename starts with one of the prefixes defined in `options.prefixes`.
 
-source: [src/rules/metadata-should-have-prefix.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/metadata-should-have-prefix.ts)
+Source: [src/rules/metadata-should-have-prefix.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/metadata-should-have-prefix.ts)
 
 #### Options
 
