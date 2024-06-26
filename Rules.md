@@ -34,8 +34,8 @@ Source: [src/rules/object-should-have-a-description.ts](https://github.com/tomca
 
 ## object-description-minimum-length
 
-**Description** <br><br>
-A custom object should have a description, describing how the object is used. The description should be at least `{option.minimumLength}` characters long.
+**Description**
+* A custom object should have a description, describing how the object is used. The description should be at least `{option.minimumLength}` characters long.
 
 **MetadataTypes**
 * Custom Object
@@ -57,8 +57,8 @@ Source: [src/rules/object-description-minimum-length.ts](https://github.com/tomc
 
 ## field-should-have-a-description
 
-**Description** <br><br>
-Custom fields should have a description, describing how the field is used.
+**Description**
+* Custom fields should have a description, describing how the field is used.
 
 **MetadataTypes**
 * Custom Field
@@ -80,8 +80,8 @@ Source: [src/rules/field-description-minimum-length.ts](https://github.com/tomca
 
 ## field-description-minimum-length
 
-**Description** <br><br>
-A custom field should have a description, describing how the field is used. The description should be at least `{option.minimumLength}` characters long.
+**Description**
+* A custom field should have a description, describing how the field is used. The description should be at least `{option.minimumLength}` characters long.
 
 **MetadataTypes**
 * Custom Field
@@ -103,8 +103,8 @@ Source: [src/rules/field-description-minimum-length.ts](https://github.com/tomca
 
 ## flow-should-have-a-description
 
-**Description** <br><br>
-Flows should have a description, describing how the Flow is used.
+**Description**
+* Flows should have a description, describing how the Flow is used.
 
 **MetadataTypes**
 * Flow
@@ -120,8 +120,8 @@ Source: [src/rules/flow-should-have-a-description.ts](https://github.com/tomcarm
 
 ## flow-description-minimum-length
 
-**Description** <br><br>
-A Flow should have a description, describing how the flow is used. The description should be at least `{option.minimumLength}` characters long.
+**Description**
+* A Flow should have a description, describing how the flow is used. The description should be at least `{option.minimumLength}` characters long.
 
 **MetadataTypes**
 * Flow
@@ -143,8 +143,8 @@ Source: [src/rules/flow-description-minimum-length.ts](https://github.com/tomcar
 
 ## validation-rule-description-minimum-length
 
-**Description** <br><br>
-A Validation Rule should have a description, describing how the Validation Rule is used. The description should be at least `{option.minimumLength}` characters long.
+**Description**
+* A Validation Rule should have a description, describing how the Validation Rule is used. The description should be at least `{option.minimumLength}` characters long.
 
 **MetadataTypes**
 * Validation Rule
@@ -166,8 +166,8 @@ Source: [src/rules/validation-rule-description-minimum-length.ts](https://github
 
 ## validation-rule-error-minimum-length
 
-**Description** <br><br>
-A Validation Rule should have a description, describing how the Validation Rule is used. The description should be at least `{option.minimumLength}` characters long.
+**Description**
+* A Validation Rule should have a description, describing how the Validation Rule is used. The description should be at least `{option.minimumLength}` characters long.
 
 **MetadataTypes**
 * Validation Rule
@@ -189,8 +189,8 @@ Source: [src/rules/validation-rule-error-minimum-length.ts](https://github.com/t
 
 ## metadata-should-have-prefix
 
-**Description** <br><br>
-All metata must have an API name prefix of one of the following: `{option.prefixes}`
+**Description**
+* All metata must have an API name prefix of one of the following: `{option.prefixes}`
 <br><br>or<br><br>
 Metadata of types: `{option.types}` should have one of the following prefixes: `{option.prefixes}`
 
