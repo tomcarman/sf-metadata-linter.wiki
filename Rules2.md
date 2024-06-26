@@ -1,8 +1,17 @@
-* [object-should-have-a-description](#object-should-have-a-description)
-* [object-description-minimum-length](#object-description-minimum-length)
-* [field-should-have-a-description](#field-should-have-a-description)
 
-<br>
+# Rule Set
+
+* [object-should-have-a-description](object-should-have-a-description)
+* [object-description-minimum-length](object-description-minimum-length)
+* [field-should-have-a-description](field-should-have-a-description)
+* [field-description-minimum-length](field-description-minimum-length)
+* [flow-should-have-a-description](flow-should-have-a-description)
+* [flow-description-minimum-length](flow-description-minimum-length)
+* [validation-rule-description-minimum-length](validation-rule-description-minimum-length)
+* [validation-rule-error-minimum-length](validation-rule-error-minimum-length)
+* [metadata-should-have-prefix](metadata-should-have-prefix)
+
+# Rule Documentation
 
 ## object-should-have-a-description
 
@@ -107,7 +116,7 @@ Source: [src/rules/flow-should-have-a-description.ts](https://github.com/tomcarm
 
 <br>
 
-# flow-description-minimum-length
+## flow-description-minimum-length
 
 #### Description
 A Flow should have a description, describing how the flow is used. The description should be at least `{option.minimumLength}` characters long.
@@ -130,7 +139,7 @@ Source: [src/rules/flow-description-minimum-length.ts](https://github.com/tomcar
 
 <br>
 
-# validation-rule-description-minimum-length
+## validation-rule-description-minimum-length
 
 #### Description
 A Validation Rule should have a description, describing how the Validation Rule is used. The description should be at least `{option.minimumLength}` characters long.
@@ -153,7 +162,7 @@ Source: [src/rules/validation-rule-description-minimum-length.ts](https://github
 
 <br>
 
-# validation-rule-error-minimum-length
+## validation-rule-error-minimum-length
 
 #### Description
 A Validation Rule should have a description, describing how the Validation Rule is used. The description should be at least `{option.minimumLength}` characters long.
@@ -176,7 +185,7 @@ Source: [src/rules/validation-rule-error-minimum-length.ts](https://github.com/t
 
 <br>
 
-# metadata-should-have-prefix
+## metadata-should-have-prefix
 
 #### Description
 All metata must have an API name prefix of one of the following: `{option.prefixes}`
