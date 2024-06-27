@@ -31,7 +31,7 @@ Checks that the "Description" field is populated on custom objects.
 
 **Full Description** 
 
-`Custom objects should have a description explaining the purpose of the object. Populate the 'Description' field on the custom object.`
+`Custom objects should have a description defining the purpose of the object. Populate the 'Description' field on the custom object.`
 
 **Metdata Types**
 * Custom Object
@@ -40,8 +40,38 @@ Checks that the "Description" field is populated on custom objects.
 
 Example of **incorrect** metadata for this rule
 
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <deploymentStatus>Deployed</deploymentStatus>
+    <label>Car</label>
+    <nameField>
+        <encryptionScheme>None</encryptionScheme>
+        <label>Car Name</label>
+        <trackHistory>true</trackHistory>
+        <type>Text</type>
+    </nameField>
+    <pluralLabel>Cars</pluralLabel>
+</CustomObject>
+```
 
 Example of **correct** metadata for this rule
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <deploymentStatus>Deployed</deploymentStatus>
+    <description>Car</description>
+    <label>Car</label>
+    <nameField>
+        <encryptionScheme>None</encryptionScheme>
+        <label>Car Name</label>
+        <trackHistory>true</trackHistory>
+        <type>Text</type>
+    </nameField>
+    <pluralLabel>Cars</pluralLabel>
+</CustomObject>
+```
 
 ### Implementation
 
