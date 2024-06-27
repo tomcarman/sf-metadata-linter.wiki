@@ -432,7 +432,7 @@ Whilst this is often considered bad practice, this rule can be used to enforce i
 
 **Short Description**
 
-`Metadata should have a prefix.`
+`Metadata API names should have a prefix.`
 
 **Full Description** 
 
