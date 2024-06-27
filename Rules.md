@@ -20,21 +20,31 @@
 
 ## no-missing-description-on-objects
 
-### Intent
-Ensure that custom objects have a description.
+### Purpose
+Checks that the "Description" field is populated on custom objects.
 
-### Short Description
-Custom  objects should have a description.
+### Rule Details
 
-### Full Description
-Custom objects should have a description explaining the purpose of the object. Populate the 'Description' field on the custom object.
+**Short Description**
 
-### Metdata Types
+`Custom objects should have a description.`
+
+**Full Description** 
+
+`Custom objects should have a description explaining the purpose of the object. Populate the 'Description' field on the custom object.`
+
+**Metdata Types**
 * Custom Object
 
+### Examples
+
+Example of **incorrect** metadata for this rule
+
+
+Example of **correct** metadata for this rule
+
 ### Implementation
-* Identifies metadata files that end with `.object-meta.xml` and have a `__c` or `__e` in the filename. 
-* Checks for a `<description>` tag in the file. 
+
 Source: [src/rules/no-missing-description-on-objects.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/no-missing-description-on-objects.ts)
 
 <br>
