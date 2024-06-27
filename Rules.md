@@ -41,6 +41,7 @@ Example of **incorrect** metadata for this rule
 <?xml version="1.0" encoding="UTF-8"?>
 <CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
     <deploymentStatus>Deployed</deploymentStatus>
+    <!-- Description is missing -->
     <label>Car</label>
     <nameField>
         <encryptionScheme>None</encryptionScheme>
