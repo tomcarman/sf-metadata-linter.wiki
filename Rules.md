@@ -1,16 +1,16 @@
 
-* [object-should-have-a-description](#object-should-have-a-description)
-* [object-description-minimum-length](#object-description-minimum-length)
-* [field-should-have-a-description](#field-should-have-a-description)
-* [field-description-minimum-length](#field-description-minimum-length)
-* [flow-should-have-a-description](#flow-should-have-a-description)
-* [flow-description-minimum-length](#flow-description-minimum-length)
-* [validation-rule-description-minimum-length](#validation-rule-description-minimum-length)
-* [validation-rule-error-minimum-length](#validation-rule-error-minimum-length)
-* [metadata-should-have-prefix](#metadata-should-have-prefix)
-* [metadata-should-not-have-prefix](#metadata-should-not-have-prefix)
-* [picklist-values-should-not-contain-double-spaces](#picklist-values-should-not-contain-double-spaces)
-* [value-set-should-not-contain-double-spaces](#value-set-should-not-contain-double-spaces)
+* [no-missing-description-on-objects](#no-missing-description-on-objects)
+* [description-min-length-on-objects](#description-min-length-on-objects)
+* [no-missing-description-on-fields](#no-missing-description-on-fields)
+* [description-min-length-on-fields](#description-min-length-on-fields)
+* [no-missing-description-on-flows](#no-missing-description-on-flows)
+* [description-min-length-on-flows](#description-min-length-on-flows)
+* [description-min-length-on-validation-rules](#description-min-length-on-validation-rules)
+* [error-message-min-length-on-validation-rules](#error-message-min-length-on-validation-rules)
+* [no-missing-prefix-on-metadata](#no-missing-prefix-on-metadata)
+* [no-prefix-on-metadata](#no-prefix-on-metadata)
+* [no-double-spaces-in-picklist-fields](#no-double-spaces-in-picklist-fields)
+* [no-double-spaces-in-value-sets](#no-double-spaces-in-value-sets)
 
 <br>
 
@@ -18,7 +18,7 @@
 
 <br>
 
-## object-should-have-a-description
+## no-missing-description-on-objects
 
 ### Intent
 Ensure that custom objects have a description.
@@ -35,11 +35,11 @@ Custom objects should have a description explaining the purpose of the object. P
 ### Implementation
 * Identifies metadata files that end with `.object-meta.xml` and have a `__c` or `__e` in the filename. 
 * Checks for a `<description>` tag in the file. 
-Source: [src/rules/object-should-have-a-description.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/object-should-have-a-description.ts)
+Source: [src/rules/no-missing-description-on-objects.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/no-missing-description-on-objects.ts)
 
 <br>
 
-## object-description-minimum-length
+## description-min-length-on-objects
 
 **Description**
 * A custom object should have a description, describing how the object is used. The description should be at least `{option.minimumLength}` characters long.
@@ -52,7 +52,7 @@ Source: [src/rules/object-should-have-a-description.ts](https://github.com/tomca
 * Identifies metadata files that end with `.object-meta.xml` and have a `__c` or `__e` in the filename.
 * Checks the length of the value in the `<description>` tag in the file against the `{option.minimumLength}`
 
-Source: [src/rules/object-description-minimum-length.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/object-description-minimum-length.ts)
+Source: [src/rules/description-min-length-on-objects.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/description-min-length-on-objects.ts)
 
 **Options**
 
@@ -62,7 +62,7 @@ Source: [src/rules/object-description-minimum-length.ts](https://github.com/tomc
 
 <br>
 
-## field-should-have-a-description
+## no-missing-description-on-fields
 
 **Description**
 * Custom fields should have a description, describing how the field is used.
@@ -75,7 +75,7 @@ Source: [src/rules/object-description-minimum-length.ts](https://github.com/tomc
 * Identifies metadata files that end with `.field-meta.xml` and have a `__c` or `__e` in the filename.
 * Checks the length of the value in the `<description>` tag in the file against the `{option.minimumLength}`
 
-Source: [src/rules/field-description-minimum-length.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/field-description-minimum-length.ts)
+Source: [src/rules/description-min-length-on-fields.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/description-min-length-on-fields.ts)
 
 **Options**
 
@@ -85,7 +85,7 @@ Source: [src/rules/field-description-minimum-length.ts](https://github.com/tomca
 
 <br>
 
-## field-description-minimum-length
+## description-min-length-on-fields
 
 **Description**
 * A custom field should have a description, describing how the field is used. The description should be at least `{option.minimumLength}` characters long.
@@ -98,7 +98,7 @@ Source: [src/rules/field-description-minimum-length.ts](https://github.com/tomca
 * Identifies metadata files that end with `.field-meta.xml` and have a `__c` or `__e` in the filename.
 * Checks the length of the value in the `<description>` tag in the file against the `{option.minimumLength}`
 
-Source: [src/rules/field-description-minimum-length.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/field-description-minimum-length.ts)
+Source: [src/rules/description-min-length-on-fields.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/description-min-length-on-fields.ts)
 
 **Options**
 
@@ -108,7 +108,7 @@ Source: [src/rules/field-description-minimum-length.ts](https://github.com/tomca
 
 <br>
 
-## flow-should-have-a-description
+## no-missing-description-on-flows
 
 **Description**
 * Flows should have a description, describing how the Flow is used.
@@ -121,11 +121,11 @@ Source: [src/rules/field-description-minimum-length.ts](https://github.com/tomca
 * Identifies metadata files that end with `.flow-meta.xml`. 
 * Checks for a `<description>` tag in the file. 
 
-Source: [src/rules/flow-should-have-a-description.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/flow-should-have-a-description.ts)
+Source: [src/rules/no-missing-description-on-flows.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/no-missing-description-on-flows.ts)
 
 <br>
 
-## flow-description-minimum-length
+## description-min-length-on-flows
 
 **Description**
 * A Flow should have a description, describing how the flow is used. The description should be at least `{option.minimumLength}` characters long.
@@ -138,7 +138,7 @@ Source: [src/rules/flow-should-have-a-description.ts](https://github.com/tomcarm
 * Identifies metadata files that end with `.flow-meta.xml`
 * Checks the length of the value in the `<description>` tag in the file against the `{option.minimumLength}`
 
-Source: [src/rules/flow-description-minimum-length.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/flow-description-minimum-length.ts)
+Source: [src/rules/description-min-length-on-flows.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/description-min-length-on-flows.ts)
 
 **Options**
 
@@ -148,7 +148,7 @@ Source: [src/rules/flow-description-minimum-length.ts](https://github.com/tomcar
 
 <br>
 
-## validation-rule-description-minimum-length
+## description-min-length-on-validation-rules
 
 **Description**
 * A Validation Rule should have a description, describing how the Validation Rule is used. The description should be at least `{option.minimumLength}` characters long.
@@ -161,7 +161,7 @@ Source: [src/rules/flow-description-minimum-length.ts](https://github.com/tomcar
 * Identifies metadata files that end with `.validationRule-meta.xml`
 * Checks the length of the value in the `<description>` tag in the file against the `{option.minimumLength}`
 
-Source: [src/rules/validation-rule-description-minimum-length.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/validation-rule-description-minimum-length.ts)
+Source: [src/rules/description-min-length-on-validation-rules.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/description-min-length-on-validation-rules.ts)
 
 **Options**
 
@@ -171,7 +171,7 @@ Source: [src/rules/validation-rule-description-minimum-length.ts](https://github
 
 <br>
 
-## validation-rule-error-minimum-length
+## error-message-min-length-on-validation-rules
 
 **Description**
 * A Validation Rule should have a description, describing how the Validation Rule is used. The description should be at least `{option.minimumLength}` characters long.
@@ -184,7 +184,7 @@ Source: [src/rules/validation-rule-description-minimum-length.ts](https://github
 * Identifies metadata files that end with `.validationRule-meta.xml`
 * Checks the length of the value in the `<errorMessage>` tag in the file against the `{option.minimumLength}`
 
-Source: [src/rules/validation-rule-error-minimum-length.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/validation-rule-error-minimum-length.ts)
+Source: [src/rules/error-message-min-length-on-validation-rules.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/error-message-min-length-on-validation-rules.ts)
 
 **Options**
 
@@ -194,7 +194,7 @@ Source: [src/rules/validation-rule-error-minimum-length.ts](https://github.com/t
 
 <br>
 
-## metadata-should-have-prefix
+## no-missing-prefix-on-metadata
 
 **Description**
 <br>
@@ -212,7 +212,7 @@ Metadata of types: `{option.types}` should have one of the following prefixes: `
 * Some objects are implicitly custom (eg. Validation Rule), but for metadata like Custom Fields, it checks for the presence of a `__c` or `__e` etc to avoid running against standard fields.
 * For the identified metadata files, it checks that the filename starts with one of the prefixes defined in `options.prefixes`.
 
-Source: [src/rules/metadata-should-have-prefix.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/metadata-should-have-prefix.ts)
+Source: [src/rules/no-missing-prefix-on-metadata.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/no-missing-prefix-on-metadata.ts)
 
 **Options**
 
@@ -224,7 +224,7 @@ Source: [src/rules/metadata-should-have-prefix.ts](https://github.com/tomcarman/
 
 <br>
 
-## metadata-should-not-have-prefix
+## no-prefix-on-metadata
 
 **Description**
 <br>
@@ -244,7 +244,7 @@ Metadata should not have a prefix of: `{option.prefixes}`. This applies to metad
 * Some objects are implicitly custom (eg. Validation Rule), but for metadata like Custom Fields, it checks for the presence of a `__c` or `__e` etc to avoid running against standard fields.
 * For the identified metadata files, it checks that the filename does not start with one of the prefixes defined in `options.prefixes`.
 
-Source: [src/rules/metadata-should-not-have-prefix.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/metadata-should-not-have-prefix.ts)
+Source: [src/rules/no-prefix-on-metadata.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/no-prefix-on-metadata.ts)
 
 **Options**
 
@@ -256,7 +256,7 @@ Source: [src/rules/metadata-should-not-have-prefix.ts](https://github.com/tomcar
 
 <br>
 
-## picklist-values-should-not-contain-double-spaces
+## no-double-spaces-in-picklist-fields
 
 **Description**
 * Picklist labels and values should not contain double spaces eg. `Offer  Made`.
@@ -270,11 +270,11 @@ Source: [src/rules/metadata-should-not-have-prefix.ts](https://github.com/tomcar
 * Checks if they have a type of `Picklist` or `MultiselectPicklist`
 * Checks all entries in the picklist (both label and value) for double spaces eg. `  `
 
-Source: [src/rules/picklist-values-should-not-contain-double-spaces.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/picklist-values-should-not-contain-double-spaces.ts)
+Source: [src/rules/no-double-spaces-in-picklist-fields.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/no-double-spaces-in-picklist-fields.ts)
 
 <br>
 
-## value-set-should-not-contain-double-spaces
+## no-double-spaces-in-value-sets
 
 **Description**
 * Value Set labels and values should not contain double spaces eg. `Offer  Made`.
@@ -288,6 +288,6 @@ Source: [src/rules/picklist-values-should-not-contain-double-spaces.ts](https://
 * Identifies metadata files that end with `.standardValueSet-meta.xml` or `globalValueSet-meta.xml` 
 * Checks all entries in the picklist (both label and value) for double spaces eg. `  `
 
-Source: [src/rules/value-set-should-not-contain-double-spaces.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/value-set-should-not-contain-double-spaces.ts)
+Source: [src/rules/no-double-spaces-in-value-sets.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/no-double-spaces-in-value-sets.ts)
 
 <br>
