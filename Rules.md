@@ -388,7 +388,7 @@ Checks that the "Error Message" field on validation rules meets a minimum length
 
 **Full Description** 
 
-`Validation rule error messages should be at least {option.minimumLength} characters long, and describe describe how the user should resolve the validation error. Update the 'Error Message' field on the Validation rule.`
+`Validation rule error messages should be at least {option.minimumLength} characters long, and describe how the user should resolve the validation error. Update the 'Error Message' field on the Validation rule.`
 
 **Metdata Types**
 * Validation Rule
@@ -443,7 +443,7 @@ Whilst this is often considered bad practice, this rule can be used to enforce i
 
 **Metdata Types**
 * All custom metadata or
-* Types defined by the `options.type` rule option 
+* Types defined by the `option.types` rule option 
 
 ### Rule Options
 
@@ -497,7 +497,7 @@ Alternatively this rule can be used in organisations that historically used pref
 
 **Metdata Types**
 * All custom metadata or
-* Types defined by the `options.type` rule option 
+* Types defined by the `option.types` rule option 
 
 ### Rule Options
 
