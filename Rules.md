@@ -20,19 +20,19 @@
 
 ## object-should-have-a-description
 
-**Purpose**
+### Intent
 Ensure that custom objects have a description.
 
-**Short Description**
-* Custom objects should have a description.
+### Short Description
+Custom  objects should have a description.
 
-**Full Description**
-* Custom objects should have a description explaining the purpose of the object. Populate the 'Description' field on the custom object.
+### Full Description
+Custom objects should have a description explaining the purpose of the object. Populate the 'Description' field on the custom object.
 
-**Metadata Types**
+### Metdata Types
 * Custom Object
 
-**Implementation**
+### Implementation
 * Identifies metadata files that end with `.object-meta.xml` and have a `__c` or `__e` in the filename. 
 * Checks for a `<description>` tag in the file. 
 Source: [src/rules/object-should-have-a-description.ts](https://github.com/tomcarman/sf-metadata-linter/blob/main/src/rules/object-should-have-a-description.ts)
