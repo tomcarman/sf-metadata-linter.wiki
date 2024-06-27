@@ -1,9 +1,9 @@
-
 * [no-missing-description-on-objects](#no-missing-description-on-objects)
-* [description-min-length-on-objects](#description-min-length-on-objects)
 * [no-missing-description-on-fields](#no-missing-description-on-fields)
-* [description-min-length-on-fields](#description-min-length-on-fields)
 * [no-missing-description-on-flows](#no-missing-description-on-flows)
+* [no-missing-description-on-validation-rules](#no-missing-description-on-validation-rules)
+* [description-min-length-on-objects](#description-min-length-on-objects)
+* [description-min-length-on-fields](#description-min-length-on-fields)
 * [description-min-length-on-flows](#description-min-length-on-flows)
 * [description-min-length-on-validation-rules](#description-min-length-on-validation-rules)
 * [error-message-min-length-on-validation-rules](#error-message-min-length-on-validation-rules)
